@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "timestamp": "2026-05-12T10:00:00Z",
+    "sku": "SKU001",
+    "movementType": "IN",
+    "quantity": 100
+  },
+  {
+    "id": "2",
+    "timestamp": "2026-05-12T11:00:00Z",
+    "sku": "SKU002",
+    "movementType": "OUT",
+    "quantity": 50
+  }
+]
